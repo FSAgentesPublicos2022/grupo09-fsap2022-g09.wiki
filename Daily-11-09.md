@@ -1,0 +1,1 @@
+Reunión de asesoramiento para confirmar que todos los integrantes tengan bien instalado Visual Studio y Microsoft SQL Server Management Studio 18
