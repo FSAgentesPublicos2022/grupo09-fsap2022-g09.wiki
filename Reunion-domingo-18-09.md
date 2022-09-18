@@ -1,3 +1,5 @@
+Reunión grupal. Asistentes: Daniel Chungara, Mabel Cuestas y Guillermo Ropolo.
+
 Se analizó el sistema de logueo con JWT, accediendo a las páginas
 https://www.enmilocalfunciona.io/construyendo-una-web-api-rest-segura-con-json-web-token-en-net-parte-i/
 y 
